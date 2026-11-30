@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #182b3a; background: #f5f4ee; font: 500 1rem/1.65 "Yu Gothic",Meiryo,sans-serif; line-break: strict; }
+.wrap { width: min(73rem,91%); margin-inline: auto; }
+header { background: #111a28; padding: 1.2rem 0; }
+header img { display: block; width: 10rem; max-width: 90%; height: auto; }
+main { padding-block: clamp(1.65rem,4vw,4rem); }
+h1 { font-size: clamp(1.65rem,4vw,3.25rem); margin: 0 0 clamp(1.25rem,3vw,2.2rem); }
+.editions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(1rem,2vw,2rem); }
+article { background: white; border-radius: .75rem; overflow: hidden; border: 1px solid #cfd6d4; }
+.preview { display: block; border-bottom: 1px solid #e0e3df; }
+.preview img { display: block; width: 100%; height: auto; }
+.copy { padding: clamp(1rem,2.25vw,1.75rem); }
+h2, p { margin: 0; } h2 { font-size: 1.55rem; }
+p { margin: .4rem 0 1rem; }
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1rem; }
+a { color: #244a56; text-underline-offset: .22em; }
+.links a { min-height: 44px; display: inline-flex; align-items: center; }
+.start { padding: .45rem 1rem; font-weight: 700; border-radius: 1.6rem; text-decoration: none; background: #203646; color: white; }
+a:focus-visible { outline: 3px solid #ae451c; outline-offset: -3px; }
+.links a:focus-visible { outline-offset: 3px; }
+@media(max-width: 45rem) { .editions { grid-template-columns: 1fr; } }
