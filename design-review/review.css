@@ -37,6 +37,12 @@ a { color: #205752; text-underline-offset: .2em; }
 .plan summary { padding-block: .5rem; min-height: 44px; cursor: pointer; font-weight: 750; }
 .plan-copy { padding-block: .8rem; }
 .plan h2 { font-size: 1.3rem; }
+.route{margin:1.4rem 0}
+.route>div{display:grid;grid-template-columns:minmax(9rem,.37fr) 1fr;gap:1rem;border-top:1px solid #d1dad2;padding:1rem 0}
+.route dt{font-weight:750}
+.route dd{margin:0;max-width:50rem}
+.source{margin-top:1rem}
+
 @media (max-width: 47rem) {
   .wrap { padding-inline: max(.8rem, env(safe-area-inset-left)); }
   .how-wide { display: none; }

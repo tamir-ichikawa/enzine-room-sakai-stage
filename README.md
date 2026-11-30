@@ -1,5 +1,7 @@
 # enzine room 堺の採用LP
 
+[堺の募集LPを開く](https://tamir-ichikawa.github.io/enzine-room-sakai-stage/sakai/) — 公開ページは `sakai/index.html`。B案のトップ、6つのコース、チラシの利用サポート、アクセスと見学窓口を掲載。
+
 [2版の比較](https://tamir-ichikawa.github.io/enzine-room-sakai-stage/)　／　[現行版](https://tamir-ichikawa.github.io/enzine-room-sakai-stage/current/)　／　[修正版](https://tamir-ichikawa.github.io/enzine-room-sakai-stage/revised/)
 
 現行版はチラシ反映後に採用したD案の控え。各ページは静的HTMLで、`current/` と初回の素材 `assets/v1/` を固定している。修正は `revised/index.html`、`revised/revised.css`、`revised/motion.js` で行う。比較画面にはサポート欄へ直接移動する入口もある。
