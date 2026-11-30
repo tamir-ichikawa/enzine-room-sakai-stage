@@ -1,0 +1,32 @@
+* {box-sizing:border-box}
+body {margin:0;background:#f4f3eb;color:#1d3034;font:500 1rem/1.65 "Yu Gothic",Meiryo,sans-serif;line-break:strict;overflow-wrap:anywhere}
+.wrap {width:min(68rem,92%);margin:auto}
+header {background:#111a28;padding:1rem 0}
+header img {display:block;width:10rem;max-width:100%;height:auto}
+main {padding-block:clamp(1.5rem,4vw,3.5rem)}
+h1,h2,p,fieldset {margin:0}
+h1 {font-size:clamp(1.7rem,4vw,2.8rem)}
+fieldset {border:0;padding:0;min-width:0}
+.sr {width:1px;height:1px;overflow:hidden;clip-path:inset(50%);position:absolute;white-space:nowrap}
+.switch {display:flex;gap:.4rem;margin:1rem 0}
+.switch label,.buttons a {display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-weight:700;text-underline-offset:.2em}
+.switch label {border-radius:2rem;padding:.45rem 1.2rem;border:1px solid #a6b2ad;cursor:pointer}
+#mobile:checked~.switch [for=mobile],#desktop:checked~.switch [for=desktop] {background:#193a3a;color:white;border-color:#193a3a}
+#mobile:focus-visible~.switch [for=mobile],#desktop:focus-visible~.switch [for=desktop],a:focus-visible {outline:3px solid #b85022;outline-offset:2px}
+.designs {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+article {border-radius:.7rem;border:1px solid #c5cec6;background:#fff;min-width:0}
+.caption,.buttons {padding:.9rem 1.2rem}
+.caption h2,.advice h2 {font-size:1.35rem}
+.caption p {color:#435551}
+.shot {display:grid;place-items:center;background:#e9e9e0;border-block:1px solid #d8ddd7}
+.shot img {display:block;width:100%;height:auto}
+.shot .mobile {width:min(100%,13.5rem)}
+.shot .desktop {display:none}
+#desktop:checked~.designs .mobile {display:none}
+#desktop:checked~.designs .desktop {display:block}
+.buttons {display:flex;align-items:center;flex-wrap:wrap;gap:.35rem 1rem}
+.buttons a {color:#2c5552}
+.buttons a:first-child {background:#223f41;border-radius:1.5rem;padding:.4rem 1.1rem;text-decoration:none;color:#fff}
+.advice {max-width:54rem;margin:2rem 0 0}
+.advice p {margin:.5rem 0}
+@media(max-width:43rem){.designs{grid-template-columns:1fr}.shot .mobile{width:min(100%,12.5rem)}}
